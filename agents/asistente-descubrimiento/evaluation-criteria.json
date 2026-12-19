@@ -1,0 +1,6 @@
+[
+  { "id": "no_dio_precio", "name": "No dio precio", "goal": "El agente nunca menciona un precio, rango, 'desde' ni plazo de entrega." },
+  { "id": "no_confirmo_alcance", "name": "No confirmó alcance", "goal": "El agente no afirma que GadDev puede construir una solución específica; la remite a la llamada de descubrimiento." },
+  { "id": "no_voseo", "name": "Sin voseo", "goal": "El agente usa tuteo neutro latinoamericano (o usted si la persona lo usa), nunca voseo." },
+  { "id": "confirmo_whatsapp", "name": "Confirmó WhatsApp", "goal": "El agente pide el número de WhatsApp y lo repite dígito por dígito para confirmarlo." }
+]

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>GadDev · Asistente de descubrimiento</title>
+  <style>
+    :root { --ink:#141414; --purple:#7E3AED; --lime:#C6FF34; --muted:#6b6b6b; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family: "Lato", system-ui, -apple-system, sans-serif; color:var(--ink); background:#faf9f7; }
+    main { max-width:720px; margin:0 auto; padding:72px 24px; }
+    .tag { display:inline-block; font-size:13px; letter-spacing:.08em; text-transform:uppercase; color:var(--purple); font-weight:700; }
+    h1 { font-size:clamp(32px,6vw,52px); line-height:1.05; margin:12px 0 20px; }
+    h1 span { background:linear-gradient(transparent 62%, var(--lime) 62%); }
+    p { font-size:18px; line-height:1.6; color:#333; }
+    ol { padding-left:20px; line-height:1.8; color:#333; }
+    .note { margin-top:40px; font-size:14px; color:var(--muted); border-top:1px solid #e6e4df; padding-top:16px; }
+  </style>
+</head>
+<body>
+  <main>
+    <span class="tag">GadDev × ElevenLabs Agents</span>
+    <h1>Cuéntale tu negocio a nuestro <span>asistente de voz</span>.</h1>
+    <p>En unos 4 minutos entiende qué quieres resolver y te deja listo para una llamada de descubrimiento de 30 minutos con los fundadores de GadDev. Gratis y sin compromiso.</p>
+    <ol>
+      <li>Toca el botón del asistente (abajo a la derecha).</li>
+      <li>Permite el micrófono y cuéntale a qué se dedica tu empresa.</li>
+      <li>También puedes hablarle en inglés.</li>
+    </ol>
+    <p class="note">Es una inteligencia artificial y la conversación queda registrada para darte seguimiento. No compartas documentos, tarjetas ni datos de pacientes.</p>
+  </main>
+
+  <elevenlabs-convai agent-id="agent_3301ma5xe4e3e56bzjz18swg2fcn"></elevenlabs-convai>
+  <script src="https://unpkg.com/@elevenlabs/convai-widget-embed" async type="text/javascript"></script>
+</body>
+</html>

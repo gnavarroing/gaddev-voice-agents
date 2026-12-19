@@ -1,0 +1,15 @@
+{
+  "nombre": { "type": "string", "description": "Nombre de la persona" },
+  "empresa": { "type": "string", "description": "Nombre de la empresa" },
+  "whatsapp": { "type": "string", "description": "Número de WhatsApp confirmado, solo dígitos con código de país si lo dio" },
+  "pais": { "type": "string", "description": "País donde opera" },
+  "rubro": { "type": "string", "description": "Rubro o giro del negocio" },
+  "tamano_equipo": { "type": "string", "description": "Cuántas personas trabajan en la empresa" },
+  "problema": { "type": "string", "description": "Proceso o problema que quieren resolver, en una frase" },
+  "como_lo_resuelven_hoy": { "type": "string", "description": "Cómo lo resuelven hoy (herramientas, proceso manual)" },
+  "urgencia": { "type": "string", "description": "Para cuándo lo necesitan o qué pasa si no lo resuelven" },
+  "decisor": { "type": "string", "description": "Quién toma la decisión" },
+  "tipo_contacto": { "type": "string", "enum": ["lead", "cliente_actual", "proveedor", "empleo", "otro"], "description": "Tipo de contacto" },
+  "encaje_sugerido": { "type": "string", "enum": ["alto", "medio", "bajo"], "description": "alto: empresa establecida de 15 a 100 personas con operación y problema concreto. bajo: aún no opera, compra por licitación corporativa o solo pidió precio. medio: el resto." },
+  "presion_precio": { "type": "boolean", "description": "Verdadero si la persona pidió precio más de una vez o antes de describir su negocio" }
+}
